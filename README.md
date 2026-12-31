@@ -6,9 +6,9 @@ This is a low-power, ESP32-powered LoRa board designed for general purposes. For
 
 # Blog posts
 
-- [An ESP32 LoRa board that reminds me to water the plants](https://jesus.identitylabs.mx/blog/lora-esp32-board/): the board, setup and calibration.
-- [ESP32 deep sleep drain: one GPIO reset kept a rail powered](https://jesus.identitylabs.mx/blog/fixing_deep_sleep/): finding and fixing the first deep sleep problem.
-- [ESP32 LoRa node: from 703 µA to 27 µA in deep sleep](https://jesus.identitylabs.mx/blog/low_power_update/): the later power measurements.
+- [Low-power ESP32 LoRa board for soil moisture sensing](https://jesus.identitylabs.mx/blog/lora-esp32-board/): the board, setup and calibration.
+- [Fixing deep sleep power usage on the ESP32 LoRa board](https://jesus.identitylabs.mx/blog/fixing_deep_sleep/): the first deep sleep fix.
+- [Pull-ups, GPIO and deep sleep current on the LoRa node](https://jesus.identitylabs.mx/blog/low_power_update/): the later power measurements.
 
 # The build
 

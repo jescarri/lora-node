@@ -4,6 +4,12 @@
 
 This is a low-power, ESP32-powered LoRa board designed for general purposes. For this project, I used the board with a capacitive soil moisture sensor to monitor my houseplants.
 
+# Blog posts
+
+- [An ESP32 LoRa board that reminds me to water the plants](https://jesus.identitylabs.mx/blog/lora-esp32-board/): the board, setup and calibration.
+- [ESP32 deep sleep drain: one GPIO reset kept a rail powered](https://jesus.identitylabs.mx/blog/fixing_deep_sleep/): finding and fixing the first deep sleep problem.
+- [ESP32 LoRa node: from 703 µA to 27 µA in deep sleep](https://jesus.identitylabs.mx/blog/low_power_update/): the later power measurements.
+
 # The build
 
 This is a 4-layer PCB board that features a NICERF RFM95W for the LoRa radio and an ESP-WROOM-32D as the microcontroller. Two XC6220B301MR-G LDOs create two separate power rails at 3.0V.
